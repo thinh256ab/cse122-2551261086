@@ -1,0 +1,30 @@
+body {
+    margin: 0;
+    font-family: "Times New Roman", serif;
+}
+
+h1 {
+   text-align:center;
+   margin: 0 0 22px;
+}
+
+div.bocuc-2-cot {
+    display: grid;
+    grid-templatecolumns: 220px 1 fr;
+    gap: 24px;.
+}
+
+h2.nhan-muc {
+    margin: 16px 0;
+    padding: 6px 10px;
+    background: #000000;
+    color: #fff;
+    text-align: right;
+}
+
+
+
+
+
+
+
