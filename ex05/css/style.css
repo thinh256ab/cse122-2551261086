@@ -1,28 +1,18 @@
 body {
-    margin: 0;
-    font-family: "Times New Roman", serif;
+  margin: 50px;
+  font-family: "Times New Roman", Times, serif;
 }
-
+div.bo-cuc-2-cot {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 24px;
+}
 h1 {
-   text-align:center;
-   margin: 0 0 22px;
+  color: #c2185b;
+  font-size: 26px;
+  text-align: center;
+  margin: 0 0 22px;
 }
-
-div.bocuc-2-cot {
-    display: grid;
-    grid-templatecolumns: 220px 1 fr;
-    gap: 24px;.
-}
-
-h2.nhan-muc {
-    margin: 16px 0;
-    padding: 6px 10px;
-    background: #000000;
-    color: #fff;
-    text-align: right;
-}
-
-
 
 
 
