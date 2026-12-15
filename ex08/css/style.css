@@ -1,0 +1,153 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 18px;
+    background: #f2f5f9;
+    color: #222;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.trang-tin {
+    width: 100%;
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 12px;
+    background: #fff;
+    border: 1px solid #dce5ef;
+    box-shadow: 0 0 10px rgba(28, 73, 118, 0.12);
+}
+
+.dau-trang {
+    padding: 0 4px 10px;
+    border-bottom: 1px solid #dce5ef;
+}
+
+.dau-trang h1 {
+    margin: 0;
+    color: #07529b;
+    font-size: 24px;
+}
+
+.bo-cuc {
+    display: grid;
+    grid-template-columns: 180px minmax(0, 1fr);
+    gap: 16px;
+    padding-top: 12px;
+}
+
+.menu {
+    align-self: start;
+    padding: 10px;
+    background: #f0f5fb;
+}
+
+.menu h2 {
+    margin: 0 0 8px;
+    color: #666;
+    font-size: 12px;
+}
+
+.menu a {
+    display: block;
+    padding: 5px 0;
+    color: #07529b;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.menu a:hover,
+.menu a:focus {
+    color: #003b73;
+    text-decoration: underline;
+}
+
+.chuyen-muc {
+    margin: 0 0 12px;
+    scroll-margin-top: 12px;
+}
+
+.chuyen-muc > h2 {
+    margin: 0 0 7px;
+    padding: 7px 10px;
+    background: #1268b3;
+    color: #fff;
+    font-size: 15px;
+}
+
+.tin {
+    min-height: 100px;
+    padding: 4px 4px 10px;
+    border-bottom: 1px solid #e3e8ee;
+    overflow: auto;
+}
+
+.tin h3 {
+    margin: 0 0 5px;
+    color: #07529b;
+    font-size: 14px;
+}
+
+.tin p {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.tin img {
+    float: right;
+    width: 140px;
+    height: 88px;
+    margin: 0 0 6px 12px;
+    border: 0;
+    object-fit: cover;
+}
+
+.tin-khong-anh {
+    min-height: auto;
+}
+
+@media (max-width: 640px) {
+    body {
+        padding: 8px;
+    }
+
+    .trang-tin {
+        padding: 9px;
+    }
+
+    .dau-trang h1 {
+        font-size: 21px;
+    }
+
+    .bo-cuc {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .menu {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 14px;
+    }
+
+    .menu h2 {
+        width: 100%;
+    }
+
+    .menu a {
+        padding: 2px 0;
+    }
+
+    .tin img {
+        width: min(36%, 140px);
+        height: auto;
+        aspect-ratio: 140 / 88;
+    }
+}
