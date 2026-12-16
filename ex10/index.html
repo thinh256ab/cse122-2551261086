@@ -33,7 +33,32 @@
                     <input id="dien-thoai" name="dien_thoai" type="tel" value="0987 654 321">
                 </div>
 
-                
+                <div class="truong">
+                    <label for="chu-de">Chủ đề</label>
+                    <select id="chu-de" name="chu_de">
+                        <option value="hoi-ve-khoa-hoc" selected>Hỏi về khóa học</option>
+                        <option value="tu-van-hoc-bong">Tư vấn học bổng</option>
+                        <option value="khac">Khác</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="truong">
+                <label for="noi-dung">Nội dung</label>
+                <textarea id="noi-dung" name="noi_dung" rows="4">Em muốn hỏi về lịch học bài tập môn Lập trình Web ạ.</textarea>
+            </div>
+
+            <div class="dong-form dong-hanh-dong">
+                <label class="nhan-nho">
+                    <input type="checkbox" name="dong_y_nhan_email" checked>
+                    <span>Tôi đồng ý nhận email phản hồi.</span>
+                </label>
+
+                <div class="nut-hanh-dong">
+                    <button class="nut-gui" type="submit">Gửi liên hệ</button>
+                    <button class="nut-nhap-lai" type="reset">Nhập lại</button>
+                </div>
+            </div>
         </form>
     </article>
 </body>
