@@ -137,8 +137,8 @@ header p {
 }
 
 .nut-nhap-lai {
-    border: 1px solid #dfe5ea;
-    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    background: #e2e8f0;
     color: #263445;
 }
 
@@ -147,7 +147,7 @@ header p {
 }
 
 .nut-nhap-lai:hover {
-    background: #f3f6f8;
+    background: #cbd5e1;
 }
 
 @media (max-width: 520px) {
