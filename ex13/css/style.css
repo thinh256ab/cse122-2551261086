@@ -1,0 +1,102 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    place-items: center;
+    padding: 30px 16px;
+    background: #ffffff;
+    color: #d52a2a;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.dong-ho {
+    width: min(760px, 100%);
+    display: grid;
+    justify-items: center;
+    gap: 34px;
+}
+
+.khung-so {
+    width: 100%;
+    min-height: 155px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 18px 20px;
+    border-radius: 11px;
+    background: #00004f;
+}
+
+.nhom {
+    display: flex;
+    gap: 8px;
+}
+
+.khung-so img {
+    width: 68px;
+    height: 90px;
+    object-fit: contain;
+    display: block;
+}
+
+.khung-so .hai-cham {
+    width: 68px;
+    height: 68px;
+    object-fit: contain;
+    display: block;
+    align-self: center;
+}
+
+.loi-chao {
+    width: 100%;
+    min-height: 80px;
+    margin: 0;
+    display: grid;
+    place-items: center;
+    border: 1px solid #dfe5ec;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #d52a2a;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 50px;
+    font-style: normal;
+    letter-spacing: 0;
+    line-height: 1.2;
+    text-rendering: optimizeLegibility;
+}
+
+@media (max-width: 620px) {
+    .dong-ho {
+        gap: 24px;
+    }
+
+    .khung-so {
+        min-height: 120px;
+        gap: 6px;
+        padding: 12px 8px;
+    }
+
+    .nhom {
+        gap: 3px;
+    }
+
+    .khung-so img {
+        width: min(11vw, 52px);
+        height: 70px;
+    }
+
+    .khung-so .hai-cham {
+        width: min(11vw, 52px);
+        height: 44px;
+    }
+
+    .loi-chao {
+        min-height: 68px;
+        font-size: 34px;
+    }
+}
