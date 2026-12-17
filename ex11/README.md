@@ -18,7 +18,8 @@ Trang web giới thiệu sáu danh thắng Việt Nam bằng hình ảnh. Mỗi 
 ## 3. Yêu cầu giao diện
 
 - Nền trang màu xanh đậm `#0f172a`, màu chữ chính `#e2e8f0` và màu chữ phụ `#94a3b8`.
-- Bố cục ảnh gồm 3 cột bằng nhau, sử dụng CSS Grid với khoảng cách `18px`.
+- Khung nội dung rộng tối đa `1000px`, được căn giữa trang.
+- Bố cục ảnh gồm 3 cột bằng nhau trên màn hình lớn, sử dụng CSS Grid với khoảng cách `18px`; tự chuyển thành 2 cột và 1 cột trên màn hình nhỏ.
 - Mỗi ảnh nằm trong một thẻ `<figure>` có nền `#1e293b` và bo góc `10px`.
 - Ảnh chiếm toàn bộ chiều rộng thẻ, cao `170px`, hiển thị bằng `object-fit: cover` để giữ ảnh đồng đều mà không méo.
 - Chú thích `<figcaption>` ghi số thứ tự và tên danh thắng.
