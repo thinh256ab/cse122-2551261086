@@ -2,7 +2,7 @@
 
 ## 1. Giới thiệu
 
-Trang hiển thị đồng hồ số gồm **6 ô số**: 2 ô giờ, 2 ô phút và 2 ô giây. Giữa các cặp số có dấu `:`. Thời gian được cập nhật mỗi giây bằng `setInterval`.
+Trang hiển thị đồng hồ số gồm **6 ô số**: 2 ô giờ, 2 ô phút và 2 ô giây. Giữa các cặp số có hai ảnh `haicham.gif`. Thời gian được cập nhật mỗi giây bằng `setInterval`.
 
 ## 2. Công nghệ sử dụng
 
@@ -16,7 +16,7 @@ Trang hiển thị đồng hồ số gồm **6 ô số**: 2 ô giờ, 2 ô phút
 - 2 ô đầu là giờ.
 - 2 ô giữa là phút.
 - 2 ô cuối là giây.
-- Dấu `:` ngăn cách giờ, phút và giây.
+- Hai ảnh `haicham.gif` ngăn cách giờ, phút và giây.
 - Có lời chào buổi sáng, buổi chiều hoặc buổi tối theo giờ hiện tại.
 
 ## 4. Cấu trúc thư mục
