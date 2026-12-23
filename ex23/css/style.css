@@ -145,9 +145,7 @@ body {
   background-color: var(--color-surface);
   box-shadow: 0 6px 18px var(--color-shadow);
   cursor: pointer;
-  transition:
-    box-shadow 0.3s ease,
-    transform 0.3s ease;
+  transition: box-shadow 0.3s ease;
 }
 
 .o-anh:hover,
@@ -181,6 +179,8 @@ body {
   left: 0;
   right: 0;
   bottom: 0;
+  z-index: 1;
+  pointer-events: none;
   padding: 30px 14px 12px;
   color: #ffffff;
   font-size: 14px;
@@ -193,20 +193,17 @@ body {
     transparent 100%
   );
   text-shadow: 0 1px 3px rgba(0, 0, 0, 0.55);
+  opacity: 0;
+  transform: translateY(10px);
   transition:
-    padding-bottom 0.3s ease,
-    background 0.3s ease;
+    opacity 0.3s ease,
+    transform 0.3s ease;
 }
 
 .o-anh:hover .lop-phu,
 .o-anh:focus-visible .lop-phu {
-  padding-bottom: 16px;
-  background: linear-gradient(
-    to top,
-    rgba(0, 0, 0, 0.88) 0%,
-    rgba(0, 0, 0, 0.45) 60%,
-    transparent 100%
-  );
+  opacity: 1;
+  transform: translateY(0);
 }
 
 /* Footer */
@@ -251,9 +248,5 @@ body {
 
   .header-title h1 {
     font-size: 20px;
-  }
-
-  .o-anh img {
-    height: 200px;
   }
 }
